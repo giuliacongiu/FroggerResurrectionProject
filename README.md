@@ -1,4 +1,4 @@
-# FroggerResurrectionProject
+# FroggerResurrection Project
 FroggerResurrection is a team-created academic project: a game developed in C on Linux, specifically designed to be compiled and executed in a Linux environment.
 
 In the game, a frog must cross a river by jumping over crocodiles, with the objective of closing all the dens.
