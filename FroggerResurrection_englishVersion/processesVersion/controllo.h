@@ -1,0 +1,1 @@
+void controllo(int fd[], int fd_player[], int fd_suono[]);

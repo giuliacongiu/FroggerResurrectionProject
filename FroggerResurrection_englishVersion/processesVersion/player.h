@@ -1,0 +1,1 @@
+void playerController(int fd[], int fd_player[], int fd_suono[]);
